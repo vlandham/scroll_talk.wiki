@@ -1,1 +1,3 @@
 ## [[Proposal|proposal]]
+
+## [[Outline|outline]]
