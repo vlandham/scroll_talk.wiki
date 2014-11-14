@@ -43,6 +43,11 @@ Question to research: What was the original thought around the web page - was it
 * scroll allows complete access all at one time.
 * But UX still isn't great
 
+Fun Google trends links:
+
+[Google Trends](http://www.google.com/trends/explore#q=scrollbar%2C%20scroll%20wheel&cmpt=q)
+[N Grams](https://books.google.com/ngrams/graph?content=scrollbar%2Cscrollwheel%2Cscroll+bar&year_start=1940&year_end=2008&corpus=15&smoothing=3&share=&direct_url=t1%3B%2Cscrollbar%3B%2Cc0%3B.t1%3B%2Cscroll%20bar%3B%2Cc0)
+
 ### Today - things have changed again
 
 [ScrollWheel](http://en.wikipedia.org/wiki/Scroll_wheel)
