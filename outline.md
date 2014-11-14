@@ -28,6 +28,10 @@ Question to research: What was the original thought around the web page - was it
 
 Show early mouse and scrollbar examples
 
+Scrollbar examples - image from https://twitter.com/ilistes/status/250658949467099136
+or http://mashable.com/2012/09/26/scrollbar-history/
+(could update with latest ones from Yosemite - if they look different...)
+
 * scroll allows complete access all at one time.
 * But UX still isn't great
 
