@@ -41,6 +41,8 @@ or http://mashable.com/2012/09/26/scrollbar-history/
 
 [ScrollWheel](http://en.wikipedia.org/wiki/Scroll_wheel)
 
+Good overview of the initial development of the scrollwheel on [Coding Horror](http://blog.codinghorror.com/meet-the-inventor-of-the-mouse-wheel/)
+
 Patents:
 
 * [side wheel](http://www.google.com/patents/US5313230)
