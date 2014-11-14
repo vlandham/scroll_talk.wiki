@@ -38,6 +38,8 @@
 
 * [Maine Population Towns](http://www.pressherald.com/interactive/populationchange/ "Maine Population Towns")
 
+* [Algebraic Vis](http://algebraicvis.net/2014/11/11/a_primer.html)
+
 ### Others
 
 **Horizontal Scroll**
