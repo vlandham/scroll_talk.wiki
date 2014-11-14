@@ -18,13 +18,19 @@ The reason pages beat scrolls in the physical world was better UX.
 Data vis on scrolls vs data vis in books. 
 (perhaps make the case that scrolls had some benefits over books in this arena in terms of UX & access)
 
-### Fast Forward to the Creation of the Web
+### Fast Forward
+
+to the Creation of the Web - or perhaps just GUIs
 
 (insert humorous timeline of events between scrolls and scrolling - xcd style)
 
 Some things have changed
 
-Question to research: What was the original thought around the web page - was it more of a page in a book or more of a scroll on a shelf?
+Origin of the scrollbar
+
+[Scrollbars on the Right](http://www.guidebookgallery.org/articles/handsacrossthescreen) - gives some background / history of the scrollbar. when it jumped from left to righthand side. some experimentation done with early HTML browsers. 
+
+[GEOS](http://www.guidebookgallery.org/screenshots/geosc64) - page metaphor alternative.
 
 Show early mouse and scrollbar examples
 
@@ -32,7 +38,7 @@ Scrollbar examples - image from https://twitter.com/ilistes/status/2506589494670
 or http://mashable.com/2012/09/26/scrollbar-history/
 (could update with latest ones from Yosemite - if they look different...)
 
-[Scrollbars on the Right](http://www.guidebookgallery.org/articles/handsacrossthescreen) - gives some background / history of the scrollbar. when it jumped from left to righthand side. some experimentation done with early HTML browsers. 
+Question to research: What was the original thought around the web page - was it more of a page in a book or more of a scroll on a shelf?
 
 * scroll allows complete access all at one time.
 * But UX still isn't great
@@ -42,6 +48,8 @@ or http://mashable.com/2012/09/26/scrollbar-history/
 [ScrollWheel](http://en.wikipedia.org/wiki/Scroll_wheel)
 
 Good overview of the initial development of the scrollwheel on [Coding Horror](http://blog.codinghorror.com/meet-the-inventor-of-the-mouse-wheel/)
+
+"I would argue that the mouse wheel is the first true mouse innovation since the invention of the mouse itself." -- Jeff Atwood
 
 Patents:
 
