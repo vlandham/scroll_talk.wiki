@@ -32,10 +32,19 @@ Scrollbar examples - image from https://twitter.com/ilistes/status/2506589494670
 or http://mashable.com/2012/09/26/scrollbar-history/
 (could update with latest ones from Yosemite - if they look different...)
 
+[Scrollbars on the Right](http://www.guidebookgallery.org/articles/handsacrossthescreen) - gives some background / history of the scrollbar. when it jumped from left to righthand side. some experimentation done with early HTML browsers. 
+
 * scroll allows complete access all at one time.
 * But UX still isn't great
 
 ### Today - things have changed again
+
+[ScrollWheel](http://en.wikipedia.org/wiki/Scroll_wheel)
+
+Patents:
+
+* [side wheel](http://www.google.com/patents/US5313230)
+* [mid wheel](http://www.google.com/patents/US5912661)
 
 Mice have turned into track pads have turned into touch screens. 
 
