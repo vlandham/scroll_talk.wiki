@@ -7,3 +7,8 @@ Narrative Visualizations - Jeff Heer - 2010:
 "Both messaging and interactivity can be layered on top of these genres. Messaging is the use of text to provide observations and explanations about the images. Typically this text takes familiar forms such as headlines, captions, labels, and annotations. For some visualizations, messaging can also include audio. "
 
 "There are many possible types and degrees of interactivity, though common forms in narrative visualization include navigation buttons, hover highlighting, hover details-on-demand, filtering, searching, drill-down, zooming, and time sliders. "
+
+"Narrative visualizations differ in important ways from traditional forms of storytelling. In journalism, one presents related material and sources together in a “block progression” to have clear and logical transitions, and digresses “often, but not for long” [2]. Interactive stories present difficulties for these recommendations, as giving narrative control to the reader permits lengthy unordered digressions. The de- sign structures we identify help counter these pitfalls."
+
+"Generalizing across our examples, data stories appear to be most effective when they have constrained interaction at various checkpoints within a narrative, allowing the user to explore the data without veering too far from the intended narrative. That said, further exploration of transitions between author- and reader-driven elements presents an exciting area for researchers and practitioners."
+
