@@ -12,3 +12,7 @@ Narrative Visualizations - Jeff Heer - 2010:
 
 "Generalizing across our examples, data stories appear to be most effective when they have constrained interaction at various checkpoints within a narrative, allowing the user to explore the data without veering too far from the intended narrative. That said, further exploration of transitions between author- and reader-driven elements presents an exciting area for researchers and practitioners."
 
+"For example, a martini glass structure for a visualization may be weaved into a text story: static images might first support the text and introduce the visualization; an embedded interactive visualization may appear later, perhaps with links in the text setting visualization parameters to highlight points made within the prose; finally, at the article’s end, the visualization may open up to enable free exploration. "
+
+------
+
