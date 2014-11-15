@@ -4,7 +4,9 @@ author-driven <-> reader-driven
 
 -------
 
-### Narrative Visualizations - Jeff Heer - 2010:
+### Narrative Visualizations
+
+Heer - 2010:
 
 "Visualizations themselves may incorporate a variety of media, including text, images and video, and can also be interactive, enabling stories whose telling relies as much on the reader as on the author."
 
@@ -20,5 +22,13 @@ author-driven <-> reader-driven
 
 "For example, a martini glass structure for a visualization may be weaved into a text story: static images might first support the text and introduce the visualization; an embedded interactive visualization may appear later, perhaps with links in the text setting visualization parameters to highlight points made within the prose; finally, at the article’s end, the visualization may open up to enable free exploration. "
 
+"A promising direction for future research is to focus squarely on readers’ experiences when viewing and interacting with narrative visualizations"
+
 ------
+
+### Visualization Rhetoric: Framing Effects in Narrative Visualization
+
+Hullman - 2011
+
+
 
