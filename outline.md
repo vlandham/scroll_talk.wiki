@@ -73,6 +73,10 @@ Now the experience is ready for the scroll, but is web technology?
 
 Calls it "transmedia" as well... not sure if that is a thing...
 
+Narrative Visualizations - Jeff Heer - 2010:
+
+"Visualizations themselves may incorporate a variety of media, including text, images and video, and can also be interactive, enabling stories whose telling relies as much on the reader as on the author."
+
 Its relation to data visualization
 
 Its use of mixed media
