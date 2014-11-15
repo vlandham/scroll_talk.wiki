@@ -1,6 +1,7 @@
 ### Spokes of visualizations
 
 author-driven <-> reader-driven
+explanatory <-> exploratory
 
 -------
 
@@ -30,5 +31,9 @@ Heer - 2010:
 
 Hullman - 2011
 
+"Narrative information visualizations are a style of visualization that often explores the interplay between aspects of both explorative and communicative visualization. "
 
+"This blend of explorative and communicative features presents another research opportunity though: to better understand a user’s interpretation process of a narrative visualization in light of the rhetorical conventions that the author employs."
+
+"We use the term rhetoric to refer to the set of processes by which intended meanings are represented in the visualization via a designer’s choices and then shaped by individual end-user characteristics, contextual factors involving societal or cultural codes, and the end-user’s interaction. "
 
