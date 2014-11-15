@@ -1,4 +1,10 @@
-Narrative Visualizations - Jeff Heer - 2010:
+### Spokes of visualizations
+
+author-driven <-> reader-driven
+
+-------
+
+### Narrative Visualizations - Jeff Heer - 2010:
 
 "Visualizations themselves may incorporate a variety of media, including text, images and video, and can also be interactive, enabling stories whose telling relies as much on the reader as on the author."
 
