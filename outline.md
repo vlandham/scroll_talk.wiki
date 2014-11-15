@@ -67,6 +67,8 @@ Now the experience is ready for the scroll, but is web technology?
 
 ## Interactive Storytelling
 
+[[Notes|Interactive Storytelling]]
+
 [Interactive Storytelling info](http://www.rjionline.org/blog/visualizing-news-harnessing-power-immersive-interactive-storytelling) 
 
 "The core tenets apply: immersive environments; first-person perspectives; interactivity at the forefront, yet not detracting from the core story; and a pervasive sense of empathy with those who are sharing their stories."
