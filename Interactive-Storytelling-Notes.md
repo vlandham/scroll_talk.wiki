@@ -39,3 +39,7 @@ Hullman - 2011
 
 "We aim to expand the discussion of narrative visualizations to include the role of extra-representational influencers like individual, group, and contextual differences in interpretation."
 
+"Animations leverage time to suggest a story, and partial animation that pauses or ends on particular views prioritizes through a “climactic” effect. "
+
+
+
