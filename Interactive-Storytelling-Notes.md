@@ -1,7 +1,7 @@
 ### Spokes of visualizations
 
-author-driven <-> reader-driven
-explanatory <-> exploratory
+* author-driven <-> reader-driven
+* explanatory <-> exploratory
 
 -------
 
@@ -36,4 +36,6 @@ Hullman - 2011
 "This blend of explorative and communicative features presents another research opportunity though: to better understand a user’s interpretation process of a narrative visualization in light of the rhetorical conventions that the author employs."
 
 "We use the term rhetoric to refer to the set of processes by which intended meanings are represented in the visualization via a designer’s choices and then shaped by individual end-user characteristics, contextual factors involving societal or cultural codes, and the end-user’s interaction. "
+
+"We aim to expand the discussion of narrative visualizations to include the role of extra-representational influencers like individual, group, and contextual differences in interpretation."
 
