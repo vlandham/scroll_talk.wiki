@@ -65,6 +65,8 @@ Mice have turned into track pads have turned into touch screens.
 
 Now the experience is ready for the scroll, but is web technology?
 
+Trolling mice should die post: [mice should die](http://gizmodo.com/5886574/its-time-to-exterminate-the-mouse)
+
 ## Interactive Storytelling
 
 [[Notes|Interactive Storytelling Notes]]
